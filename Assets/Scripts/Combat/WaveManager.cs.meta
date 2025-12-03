@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 11d008bfb19141543a54166399f32780
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - enemyPrefab: {fileID: 7433033894990797037, guid: 383ade877263b7e46b8ed05f74dcaefb, type: 3}
+  - playerTransform: {fileID: 8257448987855171810, guid: d4746e65cb384c24785c52ef22dc82e0, type: 3}
+  - shrine: {fileID: 6653248522746343151, guid: 45227bd3b8131ef4aa4762ed94371727, type: 3}
+  - pawnPrefab: {fileID: 7433033894990797037, guid: 383ade877263b7e46b8ed05f74dcaefb, type: 3}
+  - shooterPrefab: {fileID: 7433033894990797037, guid: 66fd3f8ec56da524aa8f1df709616149, type: 3}
+  - tankPrefab: {fileID: 7433033894990797037, guid: b603b150ef8735d4eb8f0894ef887ed1, type: 3}
+  - bossPrefab: {fileID: 7433033894990797037, guid: a831a9b78b65f344aa3293aa4e95c6a9, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
